@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalkan Pesanan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Lato', sans-serif; } h1, h2 { font-family: 'Montserrat', sans-serif; } </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="bg-white p-8 md:p-12 rounded-xl shadow-2xl max-w-lg w-full">
+        <h1 class="text-3xl font-bold text-center mb-2">Batalkan Pesanan Anda</h1>
+        <p class="text-gray-600 text-center mb-8">Masukkan nama yang Anda gunakan saat memesan.</p>
+        
+        <form id="form-batal">
+            <div class="mb-5">
+                <label for="nama" class="block mb-2 font-bold text-gray-700">Nama Pemesan</label>
+                <input type="text" id="nama" name="nama" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500" required>
+            </div>
+            <button type="submit" class="w-full bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Cari & Batalkan Pesanan</button>
+        </form>
+        <p id="response-message" class="mt-4 text-center font-bold"></p>
+    </div>
+    
+    <script src="js/batal.js" defer></script>
+</body>
+</html>

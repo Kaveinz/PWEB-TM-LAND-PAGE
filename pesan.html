@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan - Ayam Pedas Juara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Lato', sans-serif; } h1, h2 { font-family: 'Montserrat', sans-serif; } </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white p-8 md:p-12 rounded-xl shadow-2xl max-w-2xl w-full">
+        <h1 class="text-3xl font-bold text-center mb-2">Pesan Tempat & Menu Anda</h1>
+        <p class="text-gray-600 text-center mb-8">Isi detail di bawah ini untuk mengamankan pesanan Anda.</p>
+        
+        <form id="form-pesanan">
+            <div class="mb-5">
+                <label for="nama" class="block mb-2 font-bold text-gray-700">Nama Pemesan</label>
+                <input type="text" id="nama" name="nama" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500" required>
+            </div>
+
+            <div class="mb-5">
+                <label for="tanggal" class="block mb-2 font-bold text-gray-700">Jam & Tanggal Pesan</label>
+                <input type="datetime-local" id="tanggal" name="tanggal" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500" required>
+            </div>
+
+            <div class="mb-5">
+                <label class="block mb-2 font-bold text-gray-700">Tipe Pesanan</label>
+                <div class="flex space-x-4">
+                    <label class="flex items-center"><input type="radio" name="tipe" value="Dine In" class="mr-2" checked> Dine In</label>
+                    <label class="flex items-center"><input type="radio" name="tipe" value="Take Away" class="mr-2"> Take Away</label>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <label for="porsi" class="block mb-2 font-bold text-gray-700">Jumlah Porsi</label>
+                <input type="number" id="porsi" name="porsi" min="1" value="1" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500" required>
+            </div>
+
+            <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Kirim Pesanan</button>
+        </form>
+        <p id="response-message" class="mt-4 text-center font-bold"></p>
+    </div>
+
+    <script src="js/pesan.js" defer></script>
+</body>
+</html>
